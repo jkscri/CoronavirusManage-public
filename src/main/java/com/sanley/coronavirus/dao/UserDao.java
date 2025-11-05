@@ -44,5 +44,9 @@ public interface UserDao {
     //为账号添加超级管理者权限
     @Insert("insert into user_authorities(authentication_id,user_id)values(1,#{user_id})")
     public void addAdminRole(int id);
+    
+    //更新用户信息
+    @Update("update user set name=#{name},phone=#{phone},unit=#{unit} where id=#{id}")
+    public void updateUser(User user);
 
 }
