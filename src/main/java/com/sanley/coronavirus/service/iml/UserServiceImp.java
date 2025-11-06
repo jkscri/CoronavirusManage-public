@@ -46,4 +46,9 @@ public class UserServiceImp implements UserService {
     public void addAdminRole(int id) {
         dao.addAdminRole(id);
     }
+    
+    @Override
+    public void updateUser(User user) {
+        dao.updateUser(user);
+    }
 }

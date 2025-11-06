@@ -22,5 +22,8 @@ public interface UserService {
 
     //为账号添加超级管理者权限
     public void addAdminRole(int id);
+    
+    //更新用户信息
+    public void updateUser(User user);
 
 }
